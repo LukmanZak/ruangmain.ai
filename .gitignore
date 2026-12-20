@@ -1,0 +1,33 @@
+# Dependencies & generated bundles
+node_modules/
+remotion-video/node_modules/
+build/remotion-bundle/
+.cache/
+dist/
+
+# Exclude audio files
+*.wav
+*.mp3
+*.aac
+*.m4a
+*.ogg
+*.flac
+*.opus
+build/audio/
+remotion-video/public/assets/sfx/*.wav
+remotion-video/public/assets/*.wav
+
+# Exclude video files
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.remotion-in-progress
+
+# Secrets & OS files
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,76 @@
+{
+  "title": "Perbedaan Antigravity App, IDE, CLI, dan SDK",
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "id": 1,
+      "key": "s1_hook",
+      "type": "vo",
+      "chunks": [
+        "Pernah bingung nggak, pas buka dokumentasi Google Antigravity, kok ada App, IDE, CLI, sampai SDK? Semuanya sama-sama agent AI, terus bedanya di mana? Salah pilih, alur kerjamu malah jadi ribet sendiri."
+      ]
+    },
+    {
+      "id": 2,
+      "key": "s2_app",
+      "type": "vo",
+      "chunks": [
+        "Pertama, Antigravity App. Ini aplikasi desktop kayak pusat komando di luar editor kode.",
+        "Cocok buat jalanin beberapa agent paralel lintas proyek, ngatur jadwal tugas otomatis, kelola plugin dan MCP, sampai pantau hasil dan browser bawaan dari satu tempat."
+      ]
+    },
+    {
+      "id": 3,
+      "key": "s3_ide",
+      "type": "vo",
+      "chunks": [
+        "Kedua, Antigravity IDE. Ini editor kode visual buat kamu yang ngoding langsung di depan file. Ada autocomplete Tab dan Supercomplete, perintah blok Ctrl I, plus review diff visual.",
+        "Kalau betah di VS Code atau JetBrains, ada juga ekstensinya."
+      ]
+    },
+    {
+      "id": 4,
+      "key": "s4_bridge",
+      "type": "vo",
+      "chunks": [
+        "Nah, App dan IDE itu buat kerja visual. Dua sisanya ini dipakai pas kamu butuh yang lebih ringan atau full otomatis."
+      ]
+    },
+    {
+      "id": 5,
+      "key": "s5_cli",
+      "type": "vo",
+      "chunks": [
+        "Ketiga, Antigravity CLI lewat perintah agy di terminal. Jauh lebih enteng buat kerja cepat di shell atau server remote tanpa tampilan berat.",
+        "Bisa mode interaktif pakai perintah slash, atau mode headless satu kali jalan lewat flag minus p."
+      ]
+    },
+    {
+      "id": 6,
+      "key": "s6_sdk",
+      "type": "vo",
+      "chunks": [
+        "Keempat, Antigravity SDK lewat library Python google-antigravity. Ini bukan aplikasi buat diajak ngobrol di layar, tapi mesin agent yang kamu tanam ke kode sendiri.",
+        "Jadi kamu atur kunci API, izin tools, sampai alur multi-agent otomatis di skrip atau pipeline."
+      ]
+    },
+    {
+      "id": 7,
+      "key": "s7_matrix",
+      "type": "vo",
+      "chunks": [
+        "Biar gampang milih: mau atur banyak agent lintas proyek, buka App. Mau ngoding langsung di editor, pakai IDE. Mau sat-set di terminal atau SSH, pakai CLI. Mau tanam agent ke aplikasi sendiri, pakai SDK."
+      ]
+    },
+    {
+      "id": 8,
+      "key": "s8_cta",
+      "type": "vo",
+      "chunks": [
+        "Kalau kerjaanmu sekarang paling cocok pakai yang mana: App, IDE, CLI, atau SDK? Tulis di komentar ya."
+      ]
+    }
+  ]
+}

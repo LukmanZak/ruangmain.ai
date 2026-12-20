@@ -1,0 +1,67 @@
+{
+  "model": "gemini-4-live",
+  "voice": "Rasalgethi",
+  "scenes": [
+    {
+      "id": 1,
+      "key": "s1_hook",
+      "words": 31,
+      "durationSec": 12.89,
+      "file": "assets/vo_scene1.wav"
+    },
+    {
+      "id": 2,
+      "key": "s2_app",
+      "words": 38,
+      "durationSec": 15.925,
+      "file": "assets/vo_scene2.wav"
+    },
+    {
+      "id": 3,
+      "key": "s3_ide",
+      "words": 38,
+      "durationSec": 16.12,
+      "file": "assets/vo_scene3.wav"
+    },
+    {
+      "id": 4,
+      "key": "s4_bridge",
+      "words": 21,
+      "durationSec": 7.9,
+      "file": "assets/vo_scene4.wav"
+    },
+    {
+      "id": 5,
+      "key": "s5_cli",
+      "words": 38,
+      "gapSec": 0.18,
+      "chunkRawDurs": [
+        9.68,
+        6
+      ],
+      "durationSec": 14.845,
+      "file": "assets/vo_scene5.wav"
+    },
+    {
+      "id": 6,
+      "key": "s6_sdk",
+      "words": 39,
+      "durationSec": 17.325,
+      "file": "assets/vo_scene6.wav"
+    },
+    {
+      "id": 7,
+      "key": "s7_matrix",
+      "words": 34,
+      "durationSec": 12.99,
+      "file": "assets/vo_scene7.wav"
+    },
+    {
+      "id": 8,
+      "key": "s8_cta",
+      "words": 17,
+      "durationSec": 7.02,
+      "file": "assets/vo_scene8.wav"
+    }
+  ]
+}

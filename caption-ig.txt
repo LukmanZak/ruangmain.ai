@@ -1,0 +1,29 @@
+Buka dokumentasi Google Antigravity terus bingung lihat ada App, IDE, CLI, dan SDK? Semuanya sama-sama pakai ekosistem agent AI yang sama — tapi kalau salah pilih, alur kerjamu malah jadi ribet sendiri.
+
+Ini bedanya secara singkat:
+
+1. Antigravity App (Desktop)
+Pusat komando di luar editor kode. Cocok buat jalanin beberapa agent paralel lintas proyek, ngatur jadwal tugas otomatis (scheduled tasks), kelola plugin & MCP, sampai pantau hasil dari browser bawaan.
+
+2. Antigravity IDE (& Extensions)
+Editor kode visual buat kamu yang suka ngoding langsung di depan file. Ada Tab / Supercomplete, perintah blok Ctrl+I, dan review diff visual. Kalau sudah nyaman di VS Code, JetBrains, Android Studio, Xcode, Visual Studio, Zed, atau Eclipse, ada juga ekstensi resminya.
+
+3. Antigravity CLI (agy)
+Ringan banget di terminal, shell, atau server remote (SSH). Bisa mode interaktif pakai perintah slash (/diff, /usage, /permissions), atau mode headless sekali jalan lewat flag -p.
+
+4. Antigravity SDK (google-antigravity)
+Library Python buat menanamkan mesin agent langsung ke dalam aplikasi, skrip, atau pipeline otomatis buatanmu sendiri — lengkap dengan kontrol API key / Vertex / model lokal, tools, dan policy lewat kode.
+
+Biar gampang milih:
+- Lintas proyek & jadwal tugas: App
+- Ngoding langsung & review diff: IDE
+- Terminal, SSH & skrip shell: CLI
+- Bikin aplikasi/otomasi sendiri: SDK
+
+Catatan: App, IDE Extensions, dan CLI bisa berbagi login lokal + konfigurasi folder .agents/.
+
+Kalau alur kerjamu sekarang paling cocok pakai yang mana: App, IDE, CLI, atau SDK? Tulis di komentar ya.
+
+Simpan postingan ini biar nggak salah pilih pas mulai pakai Google Antigravity.
+
+#googleantigravity #aicoding #developerindonesia #programming #python #cli #ide #sdk #teknologi #belajarprogramming #aiagent #codingindonesia
